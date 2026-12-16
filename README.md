@@ -18,8 +18,10 @@
 
 Первый запуск проверяет реакцию на пустое имя обогревателя и отрицательную мощность (вывод `Invalid input`), после чего вводятся корректные данные для `Heater A`, `Lamp B` и `AC C`[cite: 33]. Второй запуск проверяет граничные значения (`n = 0` для лампы и недопустимое значение `105` с последующим вводом `100` для кондиционера)[cite: 32].
 
-* Скриншот 1 (проверка валидации и базовый запуск): `screenshots/t1_1.png`
-* Скриншот 2 (граничные значения и повторный ввод): `screenshots/t1_2.png`[cite: 32, 33]
+* <img width="915" height="523" alt="image" src="https://github.com/user-attachments/assets/37d11ded-18a4-4d73-bd82-d456682708b5" />
+
+* <img width="915" height="423" alt="image" src="https://github.com/user-attachments/assets/cb7fb75c-09d6-4702-92d6-f2625c3f7a0d" />
+
 
 # Задание 2
 
@@ -39,8 +41,10 @@
 
 При первом запуске в `processAppliances` передаётся пустой вектор без деления на ноль[cite: 31]. При втором запуске обрабатывается коллекция из шести приборов (`Heater 1`, `Heater 2`, `Lamp 1`, `Lamp 2`, `AC 1`, `AC 2`), вычисляются сумма (`26.20 kWh`), среднее (`4.37 kWh`), максимум (`AC 2 (7.20 kWh)`) и выполняется очистка вектора[cite: 24, 30].
 
-* Скриншот 1 (обработка пустой коллекции): `screenshots/t2_1.png`
-* Скриншот 2 (обработка шести объектов, метрики и очистка): `screenshots/t2_2.png`[cite: 30, 31]
+* <img width="915" height="242" alt="image" src="https://github.com/user-attachments/assets/29e5726c-3987-4b57-b7e2-dc187515c210" />
+
+* <img width="915" height="311" alt="image" src="https://github.com/user-attachments/assets/c2bd1949-4110-493c-977d-0b8f926397b3" />
+
 
 # Задание 3
 
@@ -60,8 +64,10 @@
 
 Функция проверена на пустом векторе, векторе из одного элемента и векторе с повторениями для типов `int` (порог `5`), `double` (порог `2.5`) и `std::string` (порог `"lamp"`)[cite: 24, 28, 29].
 
-* Скриншот 1 (тесты на типах `int` и `double`): `screenshots/t3_1.png`
-* Скриншот 2 (тесты на типе `std::string`): `screenshots/t3_2.png`[cite: 28, 29]
+* <img width="915" height="273" alt="image" src="https://github.com/user-attachments/assets/2e4d36dd-a551-45d8-aa70-a2080156b467" />
+
+* <img width="915" height="241" alt="image" src="https://github.com/user-attachments/assets/1f5d204e-7b88-4006-84e2-04b42c813575" />
+
 
 # Задание 4
 
@@ -81,5 +87,7 @@
 
 Контейнер протестирован на пустом состоянии (вызов `erase(0)` выбрасывает `Index out of range`), добавлении пяти элементов с дубликатами, поиске существующих и отсутствующих значений, удалении по индексу и обращении по недопустимому индексу для `Catalog<int>`, `Catalog<std::string>` и `Catalog<Record>`[cite: 24, 26, 27].
 
-* Скриншот 1 (тесты для `Catalog<int>` и `Catalog<std::string>`): `screenshots/t4_1.png`
-* Скриншот 2 (тесты для `Catalog<Record>` и обработка исключений): `screenshots/t4_2.png`[cite: 26, 27]
+* <img width="915" height="610" alt="image" src="https://github.com/user-attachments/assets/78a1fe74-bb7a-4910-8af1-331edd5cb15b" />
+
+* <img width="915" height="192" alt="image" src="https://github.com/user-attachments/assets/5850c632-1c84-4a6f-a80b-fbe0b2f21172" />
+
